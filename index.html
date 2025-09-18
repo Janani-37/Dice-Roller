@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roller</title>
+    <style>
+
+        #container{
+        
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        input{
+            text-align: center;
+            margin: auto;
+            padding: 5px;
+            width: 50px;
+            border-radius: 5px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: medium;
+            font-weight: 100;
+        }
+        button{
+
+            margin: 5px;
+            padding: 5px;
+            border-radius: 5px;
+            font-size: 1em;
+            background-color: rgb(150, 197, 167);
+            cursor: pointer;
+            border: none;
+
+        }
+        button:hover{
+            background-color: rgb(170, 197, 157);
+            
+        }
+        #dicsResult{
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            padding: 5px;
+        }
+        #image{
+             margin: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="container">
+        
+    <h1>Dice Roller</h1>
+    <input type="number" min="1" max="6" value="1" id="inputBox">
+    <button id="result" onclick="dicesRoller()" >Roll Dice</button>
+    <div id="dicsResult"></div>
+    <div id="image"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
